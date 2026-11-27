@@ -25,3 +25,36 @@
 ## Устранение уязвимостей
 * Для устранения **SQL-инъекции** используются параметризованные запросы. Вместо подстановки данных прямо в строку запроса (через f""), на место переменных ставятся знаки вопроса **?**, а сами данные передаются базе данных отдельно в виде кортежа (tuple).
 * Для устранения **XSS-уязвимости** используется превращение опасных спецсимволов HTML в их безопасные текстовые аналоги с помощью функции html.escape(). Так, браузер не сможет запустить такой код как скрипт.
+
+##Скрины работы
+
+**Веб-приложение**
+
+<img width="3110" height="1962" alt="image" src="https://github.com/user-attachments/assets/5b271ea8-9d57-4201-9089-5c4aab77fd2c" />
+
+**Ввод правильного и неправильного логина/пароля для входа**
+
+<img width="3088" height="688" alt="image" src="https://github.com/user-attachments/assets/89c92313-b56a-42fc-8f6b-f9635e47ad05" />
+
+<img width="3104" height="646" alt="image" src="https://github.com/user-attachments/assets/5d174559-4774-41ad-af74-6cd8452ba82e" />
+
+**Логи сервера в консоли**
+
+<img width="1410" height="712" alt="image" src="https://github.com/user-attachments/assets/d218bcc6-ff1a-4068-8931-9c2d02df5fe4" />
+
+**Эксплуатация уязвимостей на веб-приложении с уязвимостями**
+
+<img width="1452" height="480" alt="image" src="https://github.com/user-attachments/assets/c8254b94-b270-419c-b987-46dfd2e43d72" />
+
+<img width="2286" height="506" alt="image" src="https://github.com/user-attachments/assets/9bd78d9f-1ee8-4d90-8aa7-d731d834f16b" />
+
+**Веб-приложение без уязвимостей**
+
+<img width="928" height="118" alt="image" src="https://github.com/user-attachments/assets/6bc0baaa-1cee-4f80-8e34-72aa11cac6fe" />
+
+**Попытка эксплуатации уязвимостей**
+
+<img width="1686" height="478" alt="image" src="https://github.com/user-attachments/assets/84548ec9-993b-4468-93bb-c3a59c7d120e" />
+
+<img width="2310" height="414" alt="image" src="https://github.com/user-attachments/assets/ca67dbe3-04cb-4125-a7a6-2ec9517d8916" />
+
